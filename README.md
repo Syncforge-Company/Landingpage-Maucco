@@ -151,7 +151,7 @@ npm run build
 
 ## Créditos
 
-Projeto desenvolvido pela [SyncForge](https://syncforge-business.vercel.app/) para a **Maucco Consultoria e Assessoria Ambiental**.
+Projeto desenvolvido pela [SyncForge](https://syncforge.app.br/) para a **Maucco Consultoria e Assessoria Ambiental**.
 
 © 2026 Maucco. Todos os direitos reservados.
 

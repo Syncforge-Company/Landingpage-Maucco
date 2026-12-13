@@ -139,7 +139,7 @@ export function Footer() {
             <span className="block">
               Site desenvolvido pela{" "}
               <a
-                href="https://syncforge-business.vercel.app/"
+                href="https://syncforge.app.br/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-white/70 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white"
