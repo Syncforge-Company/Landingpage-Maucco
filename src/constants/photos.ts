@@ -28,35 +28,4 @@ export const photos = {
   },
 } as const;
 
-// Imagens de fundo dos cards de serviços, geradas a partir das referências
-// enviadas pelo cliente (sem uso das imagens originais, por direito autoral).
-export const servicePhotos = {
-  licenciamento: {
-    src: "/servicos/licenciamento-ambiental.svg",
-    alt: "Balança da justiça dourada em meio à floresta amazônica",
-  },
-  residuos: {
-    src: "/servicos/plano-residuos-pgrs.svg",
-    alt: "Lixeiras coloridas de coleta seletiva em um mercado",
-  },
-  laudos: {
-    src: "/servicos/laudos-tecnicos.svg",
-    alt: "Profissionais analisando documentos, gráficos e mapas sobre uma mesa",
-  },
-  treinamentos: {
-    src: "/servicos/treinamentos.svg",
-    alt: "Instrutora apresentando treinamento ambiental para uma equipe",
-  },
-  esg: {
-    src: "/servicos/praticas-esg.svg",
-    alt: "Planeta Terra cercado por círculos coloridos dos objetivos de desenvolvimento sustentável sobre a floresta",
-  },
-  projetos: {
-    src: "/servicos/elaboracao-projetos.svg",
-    alt: "Mão desenhando um projeto técnico com caneta sobre o papel",
-  },
-} as const;
-
-export type Photo =
-  | (typeof photos)[keyof typeof photos]
-  | (typeof servicePhotos)[keyof typeof servicePhotos];
+export type Photo = (typeof photos)[keyof typeof photos];
