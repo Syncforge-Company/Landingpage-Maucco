@@ -1,23 +1,39 @@
 import { WhatsappButton } from "@/components/shared/whatsapp-button";
 import { BentoCard, BentoGrid } from "@/components/ui/bento-grid";
 import { BlurFade } from "@/components/ui/blur-fade";
-import { photos, type Photo } from "@/constants/photos";
+import { photos, servicePhotos, type Photo } from "@/constants/photos";
 import { getServiceHref, services, type Service } from "@/constants/services";
 
 const cardLayouts: Partial<
   Record<Service["slug"], { photo: Photo; className: string }>
 > = {
   "licenciamento-ambiental-manaus": {
-    photo: photos.ponteRioNegro,
+    photo: servicePhotos.licenciamento,
     className: "sm:col-span-2 lg:row-span-2",
+  },
+  "pgrs-pgrss-manaus": {
+    photo: servicePhotos.residuos,
+    className: "",
+  },
+  "laudos-tecnicos-ambientais-manaus": {
+    photo: servicePhotos.laudos,
+    className: "",
   },
   "outorga-agua-pocos-efluentes-manaus": {
     photo: photos.encontroDasAguas,
     className: "",
   },
+  "treinamentos-ambientais-manaus": {
+    photo: servicePhotos.treinamentos,
+    className: "",
+  },
+  "consultoria-esg-manaus": {
+    photo: servicePhotos.esg,
+    className: "sm:col-span-2 lg:col-span-1",
+  },
   "projetos-ambientais-manaus": {
-    photo: photos.anavilhanas,
-    className: "sm:col-span-2",
+    photo: servicePhotos.projetos,
+    className: "sm:col-span-2 lg:col-span-3",
   },
 };
 
