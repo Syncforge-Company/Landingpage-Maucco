@@ -1,5 +1,4 @@
 import {
-  ClipboardCheck,
   FileCheck2,
   Files,
   GraduationCap,
@@ -48,64 +47,42 @@ export const services = [
     ],
   },
   {
-    slug: "gestao-de-residuos-manaus",
-    title: "Gestão de resíduos",
-    description:
-      "Planejamos como os resíduos devem ser coletados, armazenados, transportados e destinados.",
-    icon: Recycle,
-    seoTitle: "Gestão de Resíduos para Empresas em Manaus",
-    seoDescription:
-      "Gestão de resíduos para empresas em Manaus: coleta, armazenamento, transporte, destinação e MTR no SINIR. Fale com a Maucco pelo WhatsApp.",
-    headline: "Gestão de resíduos para empresas em Manaus",
-    intro:
-      "Organizamos o caminho dos resíduos da sua empresa, da geração à destinação final, com os registros que a fiscalização costuma pedir.",
-    whenNeeded: [
-      "Sua empresa gera resíduos e não sabe como armazenar ou destinar cada tipo.",
-      "O órgão ambiental ou um cliente pediu comprovantes de destinação.",
-      "Sua empresa precisa emitir o MTR e organizar os registros no SINIR.",
-    ],
-    whatWeDo: [
-      "Identificamos e classificamos os resíduos gerados.",
-      "Definimos como coletar, armazenar, transportar e destinar cada resíduo.",
-      "Orientamos a emissão do MTR e o uso do SINIR.",
-      "Organizamos os registros e os comprovantes da destinação.",
-    ],
-    faqs: [
-      {
-        question: "O que é o MTR?",
-        answer:
-          "MTR é o Manifesto de Transporte de Resíduos, documento que registra o transporte dos resíduos do gerador até a destinação. O sistema nacional é o SINIR.",
-      },
-    ],
-  },
-  {
     slug: "pgrs-pgrss-manaus",
-    title: "Planos de resíduos (PGRS e PGRSS)",
+    title: "Plano de Gerenciamento de Resíduos - PGRS",
     description:
-      "Elaboramos o plano de gerenciamento adequado à empresa ou ao serviço de saúde.",
-    icon: ClipboardCheck,
-    seoTitle: "PGRS e PGRSS em Manaus",
+      "Elaboramos o plano de gerenciamento para todos os tipos de resíduos, incluindo serviços de saúde (PGRSS) e construção civil (PGRSC).",
+    icon: Recycle,
+    seoTitle: "PGRS, PGRSS e PGRSC em Manaus",
     seoDescription:
-      "Elaboração de PGRS e PGRSS em Manaus para empresas e serviços de saúde, incluindo o relatório do PGRS. Fale com a Maucco pelo WhatsApp.",
-    headline: "PGRS e PGRSS em Manaus",
+      "Elaboração do Plano de Gerenciamento de Resíduos (PGRS) em Manaus para todos os tipos de resíduos, incluindo PGRSS para serviços de saúde e PGRSC para construção civil, com coleta, armazenamento, transporte, destinação e MTR no SINIR. Fale com a Maucco pelo WhatsApp.",
+    headline: "Plano de Gerenciamento de Resíduos (PGRS) em Manaus",
     intro:
-      "Elaboramos o plano de gerenciamento de resíduos adequado à sua atividade, seja uma empresa (PGRS) ou um serviço de saúde (PGRSS).",
+      "Elaboramos o Plano de Gerenciamento de Resíduos para todos os tipos de resíduos da sua atividade: o PGRS para empresas em geral, o PGRSS para resíduos de serviços de saúde e o PGRSC para resíduos da construção civil, organizando o caminho dos resíduos da geração à destinação final.",
     whenNeeded: [
       "O plano foi exigido no licenciamento ou em uma fiscalização.",
       "Sua clínica, laboratório ou consultório precisa do PGRSS.",
+      "Sua obra ou construtora precisa do PGRSC.",
+      "Sua empresa gera resíduos e não sabe como armazenar ou destinar cada tipo.",
+      "Sua empresa precisa emitir o MTR e organizar os registros no SINIR.",
       "O plano está desatualizado ou falta o relatório do PGRS.",
     ],
     whatWeDo: [
-      "Levantamos os resíduos gerados na sua operação.",
-      "Elaboramos o plano com as etapas de manejo e destinação.",
-      "Preparamos o relatório do PGRS.",
+      "Identificamos e classificamos os resíduos gerados.",
+      "Elaboramos o plano com as etapas de coleta, armazenamento, transporte e destinação.",
+      "Orientamos a emissão do MTR e o uso do SINIR.",
+      "Preparamos o relatório do PGRS e organizamos os comprovantes da destinação.",
       "Orientamos a equipe a colocar o plano em prática.",
     ],
     faqs: [
       {
-        question: "Qual é a diferença entre PGRS e PGRSS?",
+        question: "Qual é a diferença entre PGRS, PGRSS e PGRSC?",
         answer:
-          "O PGRS é o Plano de Gerenciamento de Resíduos Sólidos, usado por empresas em geral. O PGRSS é a versão para resíduos de serviços de saúde, como clínicas, laboratórios e consultórios.",
+          "O PGRS é o Plano de Gerenciamento de Resíduos Sólidos, usado por empresas em geral. O PGRSS é a versão para resíduos de serviços de saúde, como clínicas, laboratórios e consultórios, e o PGRSC é a versão para resíduos da construção civil. Elaboramos o plano adequado a cada atividade.",
+      },
+      {
+        question: "O que é o MTR?",
+        answer:
+          "MTR é o Manifesto de Transporte de Resíduos, documento que registra o transporte dos resíduos do gerador até a destinação. O sistema nacional é o SINIR.",
       },
     ],
   },
@@ -281,7 +258,7 @@ export const searchIntents = [
   },
   {
     label: "Plano de resíduos exigido",
-    detail: "PGRS e PGRSS",
+    detail: "PGRS, PGRSS e PGRSC",
     slug: "pgrs-pgrss-manaus",
   },
   {
@@ -292,7 +269,7 @@ export const searchIntents = [
   {
     label: "Transporte de resíduos sem registro",
     detail: "MTR e SINIR",
-    slug: "gestao-de-residuos-manaus",
+    slug: "pgrs-pgrss-manaus",
   },
 ] as const;
 
@@ -303,6 +280,7 @@ export const serviceKeywords = [
   "Notificação SEMMAS",
   "PGRS",
   "PGRSS",
+  "PGRSC",
   "Outorga de poço",
   "Outorga de ETE",
   "MTR e SINIR",
