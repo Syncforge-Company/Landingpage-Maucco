@@ -8,16 +8,33 @@ const cardLayouts: Partial<
   Record<Service["slug"], { photo: Photo; className: string }>
 > = {
   "licenciamento-ambiental-manaus": {
-    photo: photos.ponteRioNegro,
+    photo: photos.justica,
     className: "sm:col-span-2 lg:row-span-2",
+  },
+  "pgrs-pgrss-manaus": {
+    photo: photos.coletaSeletiva,
+    className: "",
+  },
+  "laudos-tecnicos-ambientais-manaus": {
+    photo: photos.analiseTecnica,
+    className: "",
   },
   "outorga-agua-pocos-efluentes-manaus": {
     photo: photos.encontroDasAguas,
     className: "",
   },
+  "treinamentos-ambientais-manaus": {
+    photo: photos.treinamento,
+    className: "",
+  },
+  // Com 7 serviços, a última linha da grade de 4 colunas fica 1 + 3.
+  "consultoria-esg-manaus": {
+    photo: photos.energiaSolar,
+    className: "sm:col-span-2 lg:col-span-1",
+  },
   "projetos-ambientais-manaus": {
-    photo: photos.anavilhanas,
-    className: "sm:col-span-2",
+    photo: photos.plantaTecnica,
+    className: "sm:col-span-2 lg:col-span-3",
   },
 };
 
