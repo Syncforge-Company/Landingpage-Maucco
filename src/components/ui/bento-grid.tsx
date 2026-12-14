@@ -53,6 +53,7 @@ export function BentoCard({
             alt=""
             fill
             quality={70}
+            unoptimized={photo.src.endsWith(".svg")}
             sizes="(min-width: 1024px) 50vw, 100vw"
             className="-z-20 object-cover transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none"
           />
